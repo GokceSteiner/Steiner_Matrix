@@ -1,0 +1,1 @@
+1) schreib Testbediengungen wenn matrix nicht symmetrisch ist
